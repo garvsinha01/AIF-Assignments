@@ -38,4 +38,4 @@ Diagnosis process completed.
 ```
 
 ## Conclusion
-This project demonstrates Python fundamentals through a simple rule-based medical diagnosis system. It is developed for educational purposes only and does not replace professional medical advice.
+This project demonstrates Python fundamentals through a simple rule-based medical diagnosis system.
