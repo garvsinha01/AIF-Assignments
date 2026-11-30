@@ -1,4 +1,3 @@
-
 regions = ['A', 'B', 'C', 'D']
 colors = ['Red', 'Green', 'Blue']
 
