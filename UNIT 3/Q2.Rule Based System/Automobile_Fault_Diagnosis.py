@@ -7,7 +7,6 @@ overheating = input("Is the engine overheating? ").lower()
 battery = input("Is the battery weak or dead? ").lower()
 starting = input("Is the vehicle difficult to start? ").lower()
 
-# IF-THEN Rules
 if battery == "yes" and starting == "yes":
     print("\nDiagnosis: Possible Battery Problem")
 
